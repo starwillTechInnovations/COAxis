@@ -1,0 +1,215 @@
+/* ==========================================================================
+   Responsive Breakpoints — Desktop, Tablet & Mobile
+   ========================================================================== */
+
+@media (max-width: 1180px) {
+  .site-nav {
+    display: none;
+  }
+
+  .mobile-toggle {
+    display: inline-flex;
+  }
+
+  .products-grid-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .categories-grid,
+  .categories-grid--compact,
+  .services-grid,
+  .news-horizontal-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .products-bento-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-auto-rows: auto;
+  }
+
+  .products-bento-card--large {
+    grid-column: span 2;
+    grid-row: auto;
+  }
+
+  .products-bento-card--medium,
+  .products-bento-card--small {
+    grid-column: span 1;
+    grid-row: auto;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .products-bento-card--medium .products-bento-card__media {
+    border-inline-end: 0;
+    border-block-end: 1px solid var(--border-light);
+    aspect-ratio: 16 / 9;
+    min-block-size: auto;
+  }
+
+  .apps-bento-collage {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-auto-rows: 190px;
+  }
+
+  .app-bento-tile--1,
+  .app-bento-tile--2,
+  .app-bento-tile--3,
+  .app-bento-tile--4,
+  .app-bento-tile--5,
+  .app-bento-tile--6,
+  .app-bento-tile--7,
+  .app-bento-tile--8,
+  .app-bento-tile--9 {
+    grid-column: span 1;
+    grid-row: auto;
+  }
+
+  .app-bento-tile--1 {
+    grid-column: span 2;
+  }
+
+  .hero__grid,
+  .intro-grid,
+  .why-split,
+  .tech-asymmetric-split,
+  .videos-featured-split,
+  .news-editorial-layout,
+  .tech-row,
+  .kb-magazine,
+  .product-detail-hero,
+  .detail-split,
+  .enquiry-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .bento-gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-auto-rows: 170px;
+  }
+
+  .bento-tile:nth-child(6n + 1),
+  .bento-tile:nth-child(6n + 4),
+  .bento-tile:nth-child(6n + 5),
+  .bento-tile:nth-child(6n + 6) {
+    grid-column: auto;
+    grid-row: auto;
+  }
+
+  .bento-tile:nth-child(3n + 1) {
+    grid-column: span 2;
+  }
+
+  .tech-row--reverse .tech-row__media {
+    order: 0;
+  }
+
+  .product-detail-sticky {
+    position: static;
+  }
+
+  .footer-main {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 760px) {
+  .header-utility {
+    display: none;
+  }
+
+  .header-actions .btn--primary {
+    display: none;
+  }
+
+  .products-grid-4,
+  .products-bento-grid,
+  .apps-bento-collage,
+  .categories-grid,
+  .categories-grid--compact,
+  .services-grid,
+  .applications-bento,
+  .why-pillars-row,
+  .news-horizontal-grid,
+  .bento-gallery,
+  .form-row-2,
+  .footer-main,
+  .catalogue-row {
+    grid-template-columns: 1fr;
+  }
+
+  .products-bento-card--large,
+  .app-bento-tile--1 {
+    grid-column: auto;
+  }
+
+  .intro-highlights {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .bento-tile:nth-child(3n + 1) {
+    grid-column: auto;
+  }
+
+  .video-rail-item {
+    grid-template-columns: 96px minmax(0, 1fr);
+  }
+
+  .applications-bento .application-card:first-child,
+  .applications-bento .application-card:nth-child(7) {
+    grid-column: auto;
+  }
+
+  .apps-tiles-3x3 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .news-compact-card {
+    grid-template-columns: 1fr;
+  }
+
+  .news-compact-card__img {
+    inline-size: 100%;
+    block-size: auto;
+    aspect-ratio: 16 / 9;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero__video,
+  .hero__scrim::after {
+    animation: none;
+  }
+
+  .hero__video {
+    display: none;
+  }
+
+  .category-card:hover,
+  .products-bento-card:hover,
+  .product-card:hover,
+  .application-card:hover,
+  .story-card:hover,
+  .news-card:hover,
+  .masonry-item:hover,
+  .service-card:hover,
+  .app-tile:hover,
+  .app-bento-tile:hover,
+  .bento-tile:hover,
+  .video-thumb-card:hover,
+  .btn:hover,
+  .btn:hover svg {
+    transform: none;
+  }
+
+  .category-card:hover .category-card__media img,
+  .products-bento-card:hover .products-bento-card__media img,
+  .product-card:hover .product-card__media img,
+  .masonry-item:hover .masonry-item__media img,
+  .app-tile:hover img,
+  .app-bento-tile:hover .app-bento-tile__media img,
+  .tech-media-stage:hover .tech-media-stage__img,
+  .story-card:hover .story-card__media img {
+    transform: none;
+  }
+}

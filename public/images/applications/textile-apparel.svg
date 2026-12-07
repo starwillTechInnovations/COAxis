@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="bg-tex" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+    <pattern id="mesh" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="1" fill="#334155"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg-tex)"/>
+  <rect width="800" height="500" fill="url(#mesh)"/>
+  <!-- Nested apparel pattern panels -->
+  <path d="M90 120 H270 L300 210 L250 390 H110 L90 120 Z" fill="#0052CC" fill-opacity="0.22" stroke="#60A5FA" stroke-width="2.5"/>
+  <path d="M330 110 H520 L545 250 L495 395 H345 L330 110 Z" fill="#0EA5E9" fill-opacity="0.16" stroke="#38BDF8" stroke-width="2.5"/>
+  <path d="M575 130 H710 V385 H575 V130 Z" fill="#EA580C" fill-opacity="0.14" stroke="#FB923C" stroke-width="2" stroke-dasharray="6 4"/>
+  <!-- Laser perforation micro-dot matrix -->
+  <g fill="#93C5FD" opacity="0.75">
+    <circle cx="380" cy="190" r="2.5"/><circle cx="400" cy="190" r="2.5"/><circle cx="420" cy="190" r="2.5"/><circle cx="440" cy="190" r="2.5"/>
+    <circle cx="380" cy="210" r="2.5"/><circle cx="400" cy="210" r="2.5"/><circle cx="420" cy="210" r="2.5"/><circle cx="440" cy="210" r="2.5"/>
+    <circle cx="380" cy="230" r="2.5"/><circle cx="400" cy="230" r="2.5"/><circle cx="420" cy="230" r="2.5"/><circle cx="440" cy="230" r="2.5"/>
+  </g>
+  <!-- Laser beam tracking vector -->
+  <line x1="250" y1="390" x2="510" y2="70" stroke="#EA580C" stroke-width="2.5"/>
+  <circle cx="250" cy="390" r="8" fill="#EA580C"/>
+  <text x="125" y="260" fill="#F8FAFC" font-family="monospace" font-size="13" font-weight="600">SEALED LASER EDGE</text>
+  <text x="588" y="265" fill="#FDBA74" font-family="monospace" font-size="13" font-weight="600">HTV CONTOUR</text>
+</svg>

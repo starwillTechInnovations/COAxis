@@ -1,0 +1,6 @@
+# robots.txt for GCC World
+User-agent: *
+Allow: /
+Disallow: /api/
+
+Sitemap: https://www.gccworld.com/sitemap.xml

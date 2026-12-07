@@ -1,0 +1,10 @@
+# Legacy 301 Redirects & SPA Routing Rules (Netlify / Cloudflare Pages compatible)
+/index.html                /                                      301
+/products.php              /products                              301
+/applications.php          /applications                          301
+/support.php               /support                               301
+/download.php              /downloads                             301
+/about.php                 /about                                 301
+/contact.php               /contact                               301
+/knowledge-base.html       /knowledge-base                        301
+/*                         /index.html                            200

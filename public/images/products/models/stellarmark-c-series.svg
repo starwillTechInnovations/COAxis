@@ -1,0 +1,23 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1F44"/>
+      <stop offset="100%" stop-color="#102A5C"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <rect width="800" height="500" fill="url(#grid)"/>
+  <rect x="28" y="28" width="744" height="444" rx="12" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1"/>
+        <rect x="230" y="95" width="340" height="295" rx="10" fill="#10254D" stroke="#1677FF" stroke-width="2.2"/>
+      <rect x="275" y="135" width="250" height="165" rx="6" fill="#08152E" stroke="#F28C28" stroke-width="2"/>
+      <line x1="400" y1="150" x2="400" y2="258" stroke="#F28C28" stroke-width="2.5"/>
+      <polygon points="376,258 424,258 400,285" fill="#F28C28" fill-opacity="0.35"/>
+      <rect x="310" y="315" width="180" height="26" rx="4" fill="#1E3A6E"/>
+  <rect x="52" y="48" width="210" height="28" rx="4" fill="#1677FF" fill-opacity="0.22" stroke="#1677FF" stroke-width="1"/>
+  <text x="64" y="67" fill="#E2E8F0" font-family="monospace" font-size="12" font-weight="600">LASER MARKER</text>
+  <text x="52" y="422" fill="#FFFFFF" font-family="sans-serif" font-size="24" font-weight="700">StellarMark C-Series</text>
+  <text x="52" y="450" fill="#94A3B8" font-family="monospace" font-size="13">Laser Marker // CO2 Industrial Coding</text>
+</svg>

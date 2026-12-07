@@ -1,0 +1,52 @@
+# Production Nginx Reference Config for GCC World (HTTPS + Brotli/Gzip + Caching + FastAPI Proxy)
+server {
+    listen 80;
+    server_name www.gccworld.com gccworld.com;
+    return 301 https://www.gccworld.com$request_uri;
+}
+
+server {
+    listen 443 ssl http2;
+    server_name www.gccworld.com;
+
+    root /var/www/gcc-world/dist;
+    index index.html;
+
+    # Compression
+    gzip on;
+    gzip_vary on;
+    gzip_min_length 1024;
+    gzip_types text/plain text/css application/javascript application/json image/svg+xml application/xml;
+
+    # Legacy 301 Redirects
+    rewrite ^/products\.php$ /products permanent;
+    rewrite ^/applications\.php$ /applications permanent;
+    rewrite ^/support\.php$ /support permanent;
+    rewrite ^/download\.php$ /downloads permanent;
+    rewrite ^/about\.php$ /about permanent;
+    rewrite ^/contact\.php$ /contact permanent;
+
+    # Long-term immutable cache for hashed Vite bundles & static media
+    location /assets/ {
+        expires 1y;
+        add_header Cache-Control "public, immutable";
+    }
+
+    location ~* \.(avif|webp|jpg|jpeg|png|svg|woff2)$ {
+        expires 30d;
+        add_header Cache-Control "public, stale-while-revalidate=86400";
+    }
+
+    # Future FastAPI Backend Reverse Proxy
+    location /api/ {
+        proxy_pass http://127.0.0.1:8000;
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-Proto $scheme;
+    }
+
+    # SPA History API Fallback
+    location / {
+        try_files $uri $uri/ /index.html;
+    }
+}
