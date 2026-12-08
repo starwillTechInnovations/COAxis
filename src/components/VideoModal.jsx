@@ -39,11 +39,11 @@ export default function VideoModal({ video, onClose }) {
     const drawFrame = () => {
       const w = canvas.width;
       const h = canvas.height;
-      ctx.fillStyle = "#07142D";
+      ctx.fillStyle = "#EFF6FF";
       ctx.fillRect(0, 0, w, h);
 
       // Precision grid
-      ctx.strokeStyle = "rgba(255,255,255,0.06)";
+      ctx.strokeStyle = "rgba(22, 119, 255, 0.12)";
       ctx.lineWidth = 1;
       for (let x = 0; x < w; x += 32) {
         ctx.beginPath();
@@ -59,7 +59,7 @@ export default function VideoModal({ video, onClose }) {
       }
 
       // Substrate workpiece
-      ctx.fillStyle = "#0B1F44";
+      ctx.fillStyle = "#FFFFFF";
       ctx.strokeStyle = "#1677FF";
       ctx.lineWidth = 2;
       ctx.fillRect(140, 110, w - 280, h - 180);
@@ -69,7 +69,7 @@ export default function VideoModal({ video, onClose }) {
       const gx = 200 + ((Math.sin(t * 0.03) + 1) / 2) * (w - 400);
       const gy = 160 + ((Math.cos(t * 0.045) + 1) / 2) * (h - 280);
 
-      ctx.strokeStyle = "#334155";
+      ctx.strokeStyle = "#60A5FA";
       ctx.lineWidth = 8;
       ctx.beginPath();
       ctx.moveTo(140, gy);
@@ -82,7 +82,7 @@ export default function VideoModal({ video, onClose }) {
       ctx.strokeRect(200, 160, gx - 200, gy - 160);
 
       // Laser head carriage
-      ctx.fillStyle = "#112956";
+      ctx.fillStyle = "#DBEAFE";
       ctx.strokeStyle = "#F28C28";
       ctx.lineWidth = 2;
       ctx.fillRect(gx - 18, gy - 18, 36, 36);
@@ -93,10 +93,10 @@ export default function VideoModal({ video, onClose }) {
       ctx.fillStyle = "#F28C28";
       ctx.fill();
 
-      ctx.fillStyle = "#E2E8F0";
+      ctx.fillStyle = "#1F2937";
       ctx.font = "600 13px monospace";
       ctx.fillText(`SYSTEM: ${video.machine || "GCC LaserPro"}`, 28, 36);
-      ctx.fillStyle = isPlaying ? "#F28C28" : "#94A3B8";
+      ctx.fillStyle = isPlaying ? "#F28C28" : "#64748B";
       ctx.fillText(isPlaying ? "STATUS: ACTIVE PROCESSING" : "STATUS: PAUSED", w - 220, 36);
 
       if (isPlaying) {
@@ -172,7 +172,8 @@ export default function VideoModal({ video, onClose }) {
                 aspectRatio: "16 / 9",
                 borderRadius: "10px",
                 overflow: "hidden",
-                background: "var(--navy-deep)",
+                background: "#EAF3FF",
+                border: "1px solid #C5DBFA",
                 marginBlockEnd: "1rem",
               }}
             >

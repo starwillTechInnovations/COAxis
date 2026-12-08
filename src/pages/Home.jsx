@@ -224,7 +224,7 @@ export default function Home() {
               <strong style={{ display: "block", fontSize: "0.95rem" }}>
                 Founded {companyProfile.founded}
               </strong>
-              <span style={{ fontSize: "0.78rem", color: "#cbd5e1" }}>
+              <span style={{ fontSize: "0.78rem", color: "var(--muted-text)" }}>
                 {companyProfile.headquarters}
               </span>
             </div>
@@ -417,10 +417,10 @@ export default function Home() {
                       <ZoomIn size={14} />
                     </span>
                   </div>
-                  <h3 style={{ fontFamily: "var(--font-display)", fontSize: "0.96rem", fontWeight: 700, color: "#ffffff", lineHeight: 1.25 }}>
+                  <h3 style={{ fontFamily: "var(--font-display)", fontSize: "0.96rem", fontWeight: 700, color: "var(--dark-text)", lineHeight: 1.25 }}>
                     {sample.title}
                   </h3>
-                  <span style={{ fontSize: "0.74rem", color: "#cbd5e1", marginBlockStart: "0.15rem" }}>
+                  <span style={{ fontSize: "0.74rem", color: "var(--muted-text)", marginBlockStart: "0.15rem" }}>
                     {sample.application} · {sample.machine}
                   </span>
                 </div>
@@ -494,13 +494,13 @@ export default function Home() {
         <div className="container">
           <div className="cta-band">
             <div style={{ maxWidth: "58ch" }}>
-              <span className="badge badge--orange" style={{ background: "rgba(242, 140, 40, 0.22)", color: "#fdba74", marginBlockEnd: "0.7rem" }}>
+              <span className="badge badge--orange" style={{ background: "rgba(242, 140, 40, 0.16)", color: "#b45309", marginBlockEnd: "0.7rem" }}>
                 Product Consultation
               </span>
-              <h2 className="section-title" style={{ color: "#ffffff", marginBlockEnd: "0.55rem" }}>
+              <h2 className="section-title" style={{ color: "var(--dark-text)", marginBlockEnd: "0.55rem" }}>
                 Need Help Selecting the Right GCC Laser or Finishing System?
               </h2>
-              <p style={{ color: "#dbeafe", fontSize: "0.92rem" }}>
+              <p style={{ color: "var(--muted-text)", fontSize: "0.92rem" }}>
                 Submit your substrate requirements or connect with GCC World regional offices and
                 authorized distributors.
               </p>

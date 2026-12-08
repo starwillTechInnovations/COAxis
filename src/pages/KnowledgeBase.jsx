@@ -59,10 +59,10 @@ export default function KnowledgeBase() {
                 <span className="badge badge--orange" style={{ marginBlockEnd: "0.65rem" }}>
                   Featured {leadArticle.category}
                 </span>
-                <h2 style={{ fontSize: "1.5rem", fontWeight: 700, marginBlockEnd: "0.6rem" }}>
+                <h2 style={{ fontSize: "1.5rem", fontWeight: 700, color: "var(--dark-text)", marginBlockEnd: "0.6rem" }}>
                   {leadArticle.title}
                 </h2>
-                <p style={{ color: "#cbd5e1", marginBlockEnd: "1rem" }}>{leadArticle.summary}</p>
+                <p style={{ color: "var(--muted-text)", marginBlockEnd: "1rem" }}>{leadArticle.summary}</p>
                 <Button to="/technology" variant="primary" size="sm">
                   Explore Related Laser Technology
                   <ArrowRight size={14} aria-hidden="true" />

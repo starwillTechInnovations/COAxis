@@ -27,17 +27,17 @@ export default function LatestNews() {
         <div className="news-editorial-layout">
           {leadNews && (
             <Link to="/news" className="news-feature-card">
-              <div style={{ overflow: "hidden", background: "var(--navy)" }}>
+              <div style={{ overflow: "hidden", background: "#eaf3ff" }}>
                 <OptimizedImage src={leadNews.image} alt={leadNews.title} loading="lazy" width={720} height={420} />
               </div>
               <div style={{ padding: "1.2rem 1.35rem", display: "grid", gap: "0.45rem", alignContent: "start" }}>
-                <div style={{ fontFamily: "var(--font-mono)", fontSize: "0.74rem", color: "#93c5fd" }}>
+                <div style={{ fontFamily: "var(--font-mono)", fontSize: "0.74rem", color: "var(--electric)", fontWeight: 600 }}>
                   {leadNews.date} · {leadNews.category}
                 </div>
-                <h3 style={{ fontFamily: "var(--font-display)", fontSize: "1.12rem", fontWeight: 700, color: "#ffffff", lineHeight: 1.3 }}>
+                <h3 style={{ fontFamily: "var(--font-display)", fontSize: "1.12rem", fontWeight: 700, color: "var(--dark-text)", lineHeight: 1.3 }}>
                   {leadNews.title}
                 </h3>
-                <p style={{ fontSize: "0.84rem", color: "#cbd5e1", lineHeight: 1.5 }}>
+                <p style={{ fontSize: "0.84rem", color: "var(--muted-text)", lineHeight: 1.5 }}>
                   {leadNews.summary}
                 </p>
               </div>

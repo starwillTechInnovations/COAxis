@@ -100,10 +100,10 @@ export default function Showcase() {
                       <ZoomIn size={14} />
                     </span>
                   </div>
-                  <h3 style={{ fontFamily: "var(--font-display)", fontSize: "0.98rem", fontWeight: 700, color: "#ffffff", lineHeight: 1.25 }}>
+                  <h3 style={{ fontFamily: "var(--font-display)", fontSize: "0.98rem", fontWeight: 700, color: "var(--dark-text)", lineHeight: 1.25 }}>
                     {item.title}
                   </h3>
-                  <p style={{ fontSize: "0.76rem", color: "#cbd5e1", marginBlockStart: "0.15rem" }}>
+                  <p style={{ fontSize: "0.76rem", color: "var(--muted-text)", marginBlockStart: "0.15rem" }}>
                     {item.application} · {item.machine}
                   </p>
                 </div>

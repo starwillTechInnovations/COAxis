@@ -69,6 +69,7 @@
   }
 
   .hero__grid,
+  .hero__split-grid,
   .intro-grid,
   .why-split,
   .tech-asymmetric-split,
@@ -109,6 +110,10 @@
 
   .footer-main {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .footer-brand {
+    grid-column: 1 / -1;
   }
 }
 
@@ -202,6 +207,8 @@
     transform: none;
   }
 
+  .hero__showcase-visual:hover .hero__machine-stage img,
+  .hero__showcase-visual:hover .hero__machine-chip,
   .category-card:hover .category-card__media img,
   .products-bento-card:hover .products-bento-card__media img,
   .products-bento-card.is-expanded .products-bento-card__media img,

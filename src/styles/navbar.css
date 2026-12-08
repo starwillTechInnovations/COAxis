@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Clean White Flexible Navigation Bar + Slim Navy Utility Bar
+   Clean White Flexible Navigation Bar + Airy Light Blue Utility Bar
    ========================================================================== */
 
 .site-header {
@@ -8,72 +8,73 @@
   z-index: 1000;
   background-color: #ffffff;
   color: var(--dark-text);
-  border-block-end: 1px solid var(--border-light);
+  border-block-end: 1px solid #dbeafe;
   will-change: transform, opacity;
   transition: background-color 0.28s ease, box-shadow 0.28s ease, border-color 0.28s ease, color 0.22s ease;
 }
 
 .site-header.is-scrolled {
-  background-color: rgba(11, 31, 68, 0.94);
+  background-color: rgba(255, 255, 255, 0.96);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
-  color: var(--white);
-  border-block-end-color: rgba(147, 197, 253, 0.22);
-  box-shadow: 0 12px 32px -6px rgba(7, 20, 45, 0.28);
+  color: var(--dark-text);
+  border-block-end-color: #bfdbfe;
+  box-shadow: 0 10px 28px -8px rgba(22, 119, 255, 0.14);
 }
 
 .site-header.is-scrolled .header-utility {
-  background-color: rgba(7, 20, 45, 0.72);
-  border-block-end: 1px solid rgba(255, 255, 255, 0.08);
+  background-color: #eaf3ff;
+  border-block-end: 1px solid #d3e5fe;
 }
 
 .site-header.is-scrolled .site-logo__name {
-  color: var(--white);
+  color: var(--dark-text);
 }
 
 .site-header.is-scrolled .site-logo__sub {
-  color: #93c5fd;
+  color: var(--electric);
 }
 
 .site-header.is-scrolled .nav-link {
-  color: #e2e8f0;
+  color: var(--dark-text);
 }
 
 .site-header.is-scrolled .nav-link:hover,
 .site-header.is-scrolled .nav-link[aria-expanded="true"] {
-  color: var(--white);
-  background-color: rgba(22, 119, 255, 0.22);
+  color: var(--electric);
+  background-color: #eff6ff;
 }
 
 .site-header.is-scrolled .nav-link::after {
-  background-color: #60a5fa;
+  background-color: var(--electric);
 }
 
 .site-header.is-scrolled .nav-link[aria-current="page"] {
-  color: var(--white);
+  color: var(--electric);
 }
 
 .site-header.is-scrolled .nav-link[aria-current="page"]::after {
-  background-color: var(--orange);
+  background-color: var(--electric);
 }
 
 .site-header.is-scrolled .icon-btn,
 .site-header.is-scrolled .mobile-toggle {
-  background: rgba(255, 255, 255, 0.1);
-  border-color: rgba(255, 255, 255, 0.22);
-  color: var(--white);
+  background: #f4f8ff;
+  border-color: #bfdbfe;
+  color: var(--electric);
 }
 
 .site-header.is-scrolled .icon-btn:hover,
 .site-header.is-scrolled .mobile-toggle:hover {
-  background: rgba(22, 119, 255, 0.26);
-  border-color: #60a5fa;
-  color: var(--white);
+  background: #e0eeff;
+  border-color: var(--electric);
+  color: var(--electric-hover);
 }
 
 .header-utility {
-  background-color: var(--navy);
-  color: #e2e8f0;
+  background-color: #eaf3ff;
+  color: #1f2937;
+  border-block-end: 1px solid #d5e6ff;
   font-size: 0.75rem;
 }
 
@@ -93,11 +94,14 @@
 }
 
 .header-utility__group a:hover {
-  color: var(--orange);
+  color: var(--electric);
 }
 
 .lang-select {
-  background: rgba(255, 255, 255, 0.12);
+  background: #ffffff;
+  border: 1px solid #bfdbfe;
+  border-radius: 4px;
+  color: #1f2937;
   color: var(--white);
   border: 1px solid rgba(255, 255, 255, 0.24);
   border-radius: 4px;
@@ -200,7 +204,7 @@
 }
 
 .nav-link[aria-current="page"] {
-  color: var(--navy);
+  color: var(--electric);
   font-weight: 600;
 }
 
@@ -272,7 +276,7 @@
 
 .mega-menu__intro h3 {
   font-size: 1.08rem;
-  color: var(--navy);
+  color: var(--ink);
   margin-block-end: 0.45rem;
 }
 
@@ -317,7 +321,7 @@
 .mega-card__title {
   font-size: 0.89rem;
   font-weight: 700;
-  color: var(--navy);
+  color: var(--ink);
   margin-block-end: 0.15rem;
 }
 
@@ -337,7 +341,7 @@
   border: 1px solid var(--border-strong);
   border-radius: var(--radius-sm);
   background: var(--white);
-  color: var(--navy);
+  color: var(--ink);
   font-size: 0.84rem;
   font-weight: 600;
   cursor: pointer;

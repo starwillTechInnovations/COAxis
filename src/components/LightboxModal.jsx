@@ -67,7 +67,7 @@ export default function LightboxModal({ item, onClose, onPrev, onNext }) {
           </div>
 
           <div className="gcc-dialog__body">
-            <div style={{ aspectRatio: "16 / 10", borderRadius: "8px", overflow: "hidden", background: "var(--navy)", marginBlockEnd: "1rem" }}>
+            <div style={{ aspectRatio: "16 / 10", borderRadius: "8px", overflow: "hidden", background: "#EAF3FF", border: "1px solid #C5DBFA", marginBlockEnd: "1rem" }}>
               <OptimizedImage src={item.image} alt={item.title} loading="eager" width={800} height={500} />
             </div>
 

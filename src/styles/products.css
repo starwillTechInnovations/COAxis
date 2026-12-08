@@ -57,7 +57,7 @@
   transform: scale(1.014);
   border-color: var(--orange);
   box-shadow:
-    0 18px 36px -10px rgba(11, 31, 68, 0.16),
+    0 18px 36px -10px rgba(22, 119, 255, 0.14),
     0 8px 24px -6px rgba(242, 140, 40, 0.28);
 }
 
@@ -76,7 +76,7 @@
 .products-bento-card--large.is-expanded {
   border-color: var(--orange);
   box-shadow:
-    0 20px 42px -12px rgba(11, 31, 68, 0.2),
+    0 20px 42px -12px rgba(22, 119, 255, 0.18),
     0 10px 28px -6px rgba(242, 140, 40, 0.28);
 }
 
@@ -651,7 +651,7 @@
 
 .gcc-spec-row:hover {
   border-color: var(--orange);
-  box-shadow: 0 14px 30px -10px rgba(11, 31, 68, 0.14), 0 6px 18px -6px rgba(242, 140, 40, 0.22);
+  box-shadow: 0 14px 30px -10px rgba(22, 119, 255, 0.14), 0 6px 18px -6px rgba(242, 140, 40, 0.22);
   transform: translateY(-2px);
 }
 
@@ -817,8 +817,9 @@
 }
 
 .enquiry-aside {
-  background: var(--navy);
-  color: var(--white);
+  background: linear-gradient(145deg, #f4f9ff 0%, #e4f0ff 100%);
+  color: var(--dark-text);
+  border: 1px solid #c5dbfa;
   border-radius: var(--radius-md);
   padding: clamp(1.25rem, 2.5vw, 2rem);
   display: flex;
@@ -878,9 +879,191 @@
   border-radius: var(--radius-md);
   background: var(--electric-soft);
   border: 1px solid #93c5fd;
-  color: var(--navy);
+  color: var(--dark-text);
   font-size: 0.875rem;
   display: flex;
   gap: 0.65rem;
   align-items: flex-start;
+}
+
+/* ==========================================================================
+   GCC Official Products Division Banner & Horizontal Light-Blue/White Tab Bar
+   ========================================================================== */
+.gcc-products-header-wrap {
+  background: var(--white);
+}
+
+.gcc-products-banner {
+  position: relative;
+  min-block-size: clamp(220px, 24vw, 290px);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  overflow: hidden;
+  background: #eaf3ff;
+}
+
+.gcc-products-banner__bg {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
+.gcc-products-banner__bg img {
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.gcc-products-banner__scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(0, 0, 0, 0.18) 0%,
+    rgba(0, 0, 0, 0.28) 100%
+  );
+}
+
+.gcc-products-banner__inner {
+  position: relative;
+  z-index: 2;
+  padding-block: clamp(2.4rem, 4.5vw, 3.6rem) clamp(1.4rem, 2.5vw, 2.2rem);
+  text-align: center;
+}
+
+.gcc-products-banner__heading {
+  font-family: var(--font-display);
+  font-size: clamp(2.05rem, 3.2vw, 3rem);
+  font-weight: 700;
+  color: var(--white);
+  letter-spacing: -0.02em;
+  text-shadow: 0 4px 20px rgba(0, 0, 0, 0.32);
+  margin: 0;
+}
+
+.gcc-division-tabs-strip {
+  position: relative;
+  z-index: 3;
+  inline-size: 100%;
+}
+
+.gcc-division-tabs-list {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(128px, 1fr));
+  overflow-x: auto;
+  scrollbar-width: none;
+  border-radius: 2px 2px 0 0;
+  box-shadow: 0 -4px 20px rgba(22, 119, 255, 0.16);
+}
+
+.gcc-division-tabs-list::-webkit-scrollbar {
+  display: none;
+}
+
+.gcc-division-tabs-item {
+  display: flex;
+}
+
+.gcc-division-tab {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  inline-size: 100%;
+  min-block-size: 58px;
+  padding: 0.65rem 0.75rem;
+  font-size: 0.835rem;
+  font-weight: 600;
+  line-height: 1.25;
+  background-color: #2b7ce5;
+  color: var(--white);
+  border-inline-end: 1px solid rgba(255, 255, 255, 0.28);
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.gcc-division-tabs-item:last-child .gcc-division-tab {
+  border-inline-end: 0;
+}
+
+.gcc-division-tab:hover {
+  background-color: var(--electric);
+  color: var(--white);
+}
+
+.gcc-division-tab.is-active {
+  background-color: var(--white);
+  color: #2b7ce5;
+  font-weight: 700;
+  border-inline-end-color: transparent;
+}
+
+.gcc-category-intro-band {
+  background: var(--white);
+  padding-block: 1.85rem 1.2rem;
+  border-block-end: 1px solid var(--border-light);
+}
+
+.gcc-category-intro-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-block-end: 0.85rem;
+}
+
+.gcc-category-bar-title {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.gcc-category-bar-title__accent {
+  inline-size: 3px;
+  block-size: 26px;
+  border-radius: 2px;
+  background-color: #2b7ce5;
+  flex-shrink: 0;
+}
+
+.gcc-category-bar-title h2 {
+  font-family: var(--font-display);
+  font-size: clamp(1.45rem, 1.8vw, 1.95rem);
+  font-weight: 600;
+  color: var(--dark-text);
+  margin: 0;
+  line-height: 1.2;
+}
+
+.gcc-category-jump__select {
+  min-block-size: 42px;
+  min-inline-size: 220px;
+  padding: 0.5rem 2rem 0.5rem 0.85rem;
+  border-radius: 4px;
+  border: 1px solid var(--border-strong);
+  background-color: var(--white);
+  color: var(--dark-text);
+  font-size: 0.88rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.gcc-category-jump__select:hover,
+.gcc-category-jump__select:focus-visible {
+  border-color: var(--electric);
+}
+
+.gcc-category-intro-desc {
+  font-size: 0.94rem;
+  line-height: 1.68;
+  color: var(--muted-text);
+  max-inline-size: 110ch;
+}
+
+@media (max-width: 760px) {
+  .gcc-category-jump__select {
+    min-inline-size: 180px;
+  }
 }

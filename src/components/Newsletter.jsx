@@ -29,7 +29,7 @@ export default function Newsletter() {
           <h3 style={{ fontFamily: "var(--font-display)", fontSize: "1.35rem", marginBlockEnd: "0.3rem" }}>
             GCC Product &amp; Engineering Updates
           </h3>
-          <p style={{ color: "#cbd5e1", fontSize: "0.92rem" }}>
+          <p style={{ color: "var(--muted-text)", fontSize: "0.92rem" }}>
             Receive updates on new LaserPro, StellarMark, Cutting Plotter, and Digital Finishing releases.
           </p>
         </div>
@@ -54,9 +54,9 @@ export default function Newsletter() {
             Subscribe
           </Button>
           <div aria-live="polite" style={{ flexBasis: "100%", fontSize: "0.84rem" }}>
-            {error && <span style={{ color: "#fca5a5" }}>{error}</span>}
+            {error && <span style={{ color: "#dc2626" }}>{error}</span>}
             {status && (
-              <span style={{ color: "#93c5fd", display: "inline-flex", alignItems: "center", gap: "0.35rem" }}>
+              <span style={{ color: "var(--electric)", display: "inline-flex", alignItems: "center", gap: "0.35rem" }}>
                 <Info size={15} aria-hidden="true" />
                 {status}
               </span>

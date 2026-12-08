@@ -289,15 +289,15 @@ export default function ProductDetails() {
                 <span className="badge badge--orange" style={{ marginBlockEnd: "0.75rem" }}>
                   Product Quote Request
                 </span>
-                <h2 style={{ fontFamily: "var(--font-display)", fontSize: "1.55rem", marginBlockEnd: "0.6rem" }}>
+                <h2 style={{ fontFamily: "var(--font-display)", fontSize: "1.55rem", color: "var(--dark-text)", marginBlockEnd: "0.6rem" }}>
                   Configure {product.name} for Your Facility
                 </h2>
-                <p style={{ color: "#cbd5e1", fontSize: "0.94rem" }}>
+                <p style={{ color: "var(--muted-text)", fontSize: "0.94rem" }}>
                   Request regional pricing, official full specification sheets, rotary/exhaust
                   accessories, or material sample testing.
                 </p>
               </div>
-              <div style={{ fontSize: "0.86rem", color: "#cbd5e1" }}>
+              <div style={{ fontSize: "0.86rem", color: "var(--muted-text)" }}>
                 Selected Model: <strong>{product.name}</strong> ({product.categoryName})
               </div>
             </div>

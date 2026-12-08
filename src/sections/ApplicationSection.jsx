@@ -8,7 +8,7 @@ import OptimizedImage from "../components/OptimizedImage";
 
 export default function ApplicationSection() {
   return (
-    <section className="section section--navy" id="applications-showcase" aria-label="Applications Bento Showcase">
+    <section className="section section--light-blue" id="applications-showcase" aria-label="Applications Bento Showcase">
       <div className="container">
         <SectionHeading
           eyebrow="Applications · Materials &amp; Industries"

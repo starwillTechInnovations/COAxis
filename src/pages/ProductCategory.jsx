@@ -4,7 +4,7 @@ import { ArrowLeft, ArrowRight, CheckCircle2, Download, FileText } from "lucide-
 import { productCategories, products } from "../data/products";
 import { trackEvent } from "../utils/analytics";
 import SeoMeta from "../components/SeoMeta";
-import PageBanner from "../components/PageBanner";
+import ProductDivisionTabs from "../components/ProductDivisionTabs";
 import Button from "../components/Button";
 import OptimizedImage from "../components/OptimizedImage";
 import NotFound from "./NotFound";
@@ -40,14 +40,10 @@ export default function ProductCategory() {
         schemas={[breadcrumbSchema]}
       />
 
-      <PageBanner
-        eyebrow="Product Division"
+      <ProductDivisionTabs
+        activeSlug={catObj.slug}
         title={catObj.name}
-        description={catObj.purpose}
-        breadcrumbs={[
-          { label: "Products", path: "/products" },
-          { label: catObj.name },
-        ]}
+        description={catObj.shortDescription}
       />
 
       <section className="section">

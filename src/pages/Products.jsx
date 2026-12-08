@@ -3,7 +3,7 @@ import { Link, useSearchParams } from "react-router-dom";
 import { ArrowRight } from "lucide-react";
 import { productCategories, products } from "../data/products";
 import SeoMeta from "../components/SeoMeta";
-import PageBanner from "../components/PageBanner";
+import ProductDivisionTabs from "../components/ProductDivisionTabs";
 import SearchBar from "../components/SearchBar";
 import ProductCard from "../components/ProductCard";
 import OptimizedImage from "../components/OptimizedImage";
@@ -34,11 +34,18 @@ export default function Products() {
         description="Browse GCC World's six machinery divisions: Cutting Plotter, Laser Engraver, Laser Cutter, Laser Marker, UV-Curable Inkjet Printers, and Digital Finishing Equipment."
       />
 
-      <PageBanner
-        eyebrow="Product Catalog"
-        title="GCC Industrial Equipment Portfolio"
-        description="Six core divisions spanning vinyl cutting plotters, CO2 & fiber laser engravers/cutters, industrial laser markers, UV-LED printers, and digital finishing systems."
-        breadcrumbs={[{ label: "Products" }]}
+      <ProductDivisionTabs
+        activeSlug={selectedCategory}
+        title={
+          selectedCategory === "all"
+            ? "GCC Industrial Equipment Portfolio"
+            : productCategories.find((c) => c.slug === selectedCategory)?.name
+        }
+        description={
+          selectedCategory === "all"
+            ? "Six core divisions spanning vinyl cutting plotters, CO2 & fiber laser engravers/cutters, industrial laser markers, UV-LED printers, and digital finishing systems."
+            : productCategories.find((c) => c.slug === selectedCategory)?.shortDescription
+        }
       />
 
       {/* Category Quick Jump Cards */}

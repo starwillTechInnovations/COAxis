@@ -38,10 +38,10 @@ export default function Contact() {
                   <span className="badge badge--orange" style={{ marginBlockEnd: "0.6rem" }}>
                     {topic}
                   </span>
-                  <h2 style={{ fontFamily: "var(--font-display)", fontSize: "1.55rem" }}>
+                  <h2 style={{ fontFamily: "var(--font-display)", fontSize: "1.55rem", color: "var(--dark-text)" }}>
                     Global Branch Offices
                   </h2>
-                  <p style={{ color: "#cbd5e1", fontSize: "0.92rem", marginBlockStart: "0.4rem" }}>
+                  <p style={{ color: "var(--muted-text)", fontSize: "0.92rem", marginBlockStart: "0.4rem" }}>
                     GCC supports international customers through its Taiwan headquarters, regional
                     subsidiaries, and authorized local distributors.
                   </p>
@@ -54,15 +54,15 @@ export default function Contact() {
                       style={{
                         padding: "0.85rem",
                         borderRadius: "8px",
-                        background: "rgba(255,255,255,0.06)",
-                        border: "1px solid rgba(255,255,255,0.12)",
+                        background: "#ffffff",
+                        border: "1px solid #c5dbfa",
                       }}
                     >
-                      <div style={{ display: "flex", alignItems: "center", gap: "0.4rem", fontSize: "0.82rem", color: "#93C5FD" }}>
+                      <div style={{ display: "flex", alignItems: "center", gap: "0.4rem", fontSize: "0.82rem", color: "#1677FF" }}>
                         <MapPin size={14} aria-hidden="true" />
                         <strong>{off.entity}</strong>
                       </div>
-                      <div style={{ fontSize: "0.84rem", color: "#fff", marginBlockStart: "0.2rem" }}>
+                      <div style={{ fontSize: "0.84rem", color: "var(--dark-text)", marginBlockStart: "0.2rem" }}>
                         {off.location}
                       </div>
                     </div>

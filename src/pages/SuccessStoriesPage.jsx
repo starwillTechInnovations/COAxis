@@ -32,8 +32,9 @@ export default function SuccessStoriesPage() {
           <article
             className="detail-split"
             style={{
-              background: "var(--navy)",
-              color: "var(--white)",
+              background: "linear-gradient(135deg, #f4f9ff 0%, #e4f0ff 100%)",
+              color: "var(--dark-text)",
+              border: "1px solid #c5dbfa",
               borderRadius: "16px",
               padding: "clamp(1.5rem, 3vw, 2.5rem)",
               marginBlockEnd: "2.5rem",
@@ -46,16 +47,16 @@ export default function SuccessStoriesPage() {
               <span className="badge badge--orange" style={{ justifySelf: "start" }}>
                 Featured Case Study · {featured.industry}
               </span>
-              <h2 className="section-title" style={{ color: "#fff" }}>
+              <h2 className="section-title" style={{ color: "#1f2937" }}>
                 {featured.title}
               </h2>
-              <p style={{ fontSize: "0.86rem", color: "#93C5FD", fontWeight: 600 }}>
+              <p style={{ fontSize: "0.86rem", color: "#1677ff", fontWeight: 600 }}>
                 System Used: {featured.machineUsed} · Application: {featured.application}
               </p>
-              <p style={{ color: "#cbd5e1" }}>{featured.description}</p>
-              <blockquote style={{ padding: "0.9rem", borderInlineStart: "3px solid var(--orange)", background: "rgba(255,255,255,0.06)", fontStyle: "italic", fontSize: "0.9rem" }}>
+              <p style={{ color: "#4b5563" }}>{featured.description}</p>
+              <blockquote style={{ padding: "0.9rem", borderInlineStart: "3px solid var(--orange)", background: "#ffffff", borderRadius: "0 8px 8px 0", fontStyle: "italic", fontSize: "0.9rem", color: "#1f2937" }}>
                 &ldquo;{featured.testimonial}&rdquo;
-                <footer style={{ marginBlockStart: "0.35rem", fontStyle: "normal", fontWeight: 600, fontSize: "0.8rem", color: "#fff" }}>
+                <footer style={{ marginBlockStart: "0.35rem", fontStyle: "normal", fontWeight: 600, fontSize: "0.8rem", color: "#1677ff" }}>
                   — {featured.author}
                 </footer>
               </blockquote>

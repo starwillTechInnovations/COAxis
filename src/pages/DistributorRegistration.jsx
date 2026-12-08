@@ -56,16 +56,16 @@ export default function DistributorRegistration() {
                 <span className="badge badge--orange" style={{ marginBlockEnd: "0.75rem" }}>
                   Authorized Partner Network
                 </span>
-                <h2 style={{ fontFamily: "var(--font-display)", fontSize: "1.55rem", marginBlockEnd: "0.65rem" }}>
+                <h2 style={{ fontFamily: "var(--font-display)", fontSize: "1.55rem", color: "var(--dark-text)", marginBlockEnd: "0.65rem" }}>
                   Why Partner with GCC?
                 </h2>
-                <p style={{ color: "#cbd5e1", fontSize: "0.94rem" }}>
+                <p style={{ color: "var(--muted-text)", fontSize: "0.94rem" }}>
                   GCC partners receive factory technical training, marketing collateral, demo unit
                   programs, and direct access to spare parts across Taiwan, North America, Europe,
                   and China hubs.
                 </p>
               </div>
-              <div style={{ fontSize: "0.86rem", color: "#cbd5e1" }}>
+              <div style={{ fontSize: "0.86rem", color: "var(--muted-text)" }}>
                 Ready for FastAPI backend endpoint: <code>POST {siteMetadata.apiConfig.endpoints.distributors}</code>
               </div>
             </div>

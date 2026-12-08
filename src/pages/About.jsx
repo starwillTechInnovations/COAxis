@@ -42,7 +42,7 @@ export default function About() {
               <strong style={{ display: "block", fontFamily: "var(--font-display)" }}>
                 {companyProfile.legalName}
               </strong>
-              <span style={{ fontSize: "0.8rem", color: "#cbd5e1" }}>
+              <span style={{ fontSize: "0.8rem", color: "var(--muted-text)" }}>
                 {companyProfile.stockListing}
               </span>
             </div>
@@ -111,7 +111,7 @@ export default function About() {
                 }}
               >
                 <Award size={20} style={{ color: "var(--orange)", flexShrink: 0, marginTop: "2px" }} aria-hidden="true" />
-                <span style={{ fontWeight: 600, color: "var(--navy)", fontSize: "0.94rem" }}>{rec}</span>
+                <span style={{ fontWeight: 600, color: "var(--dark-text)", fontSize: "0.94rem" }}>{rec}</span>
               </div>
             ))}
           </div>
@@ -119,7 +119,7 @@ export default function About() {
       </section>
 
       {/* Global Presence */}
-      <section className="section section--navy" id="global-presence">
+      <section className="section section--light-blue" id="global-presence">
         <div className="container">
           <SectionHeading
             eyebrow="Global Presence"
@@ -145,21 +145,22 @@ export default function About() {
                   style={{
                     padding: "1.15rem",
                     borderRadius: "10px",
-                    background: "var(--navy-elevated)",
-                    border: "1px solid rgba(255,255,255,0.14)",
+                    background: "#ffffff",
+                    border: "1px solid #c5dbfa",
+                    boxShadow: "0 4px 16px rgba(22, 119, 255, 0.06)",
                   }}
                 >
-                  <div style={{ display: "flex", alignItems: "center", gap: "0.45rem", color: "#60A5FA", fontSize: "0.8rem", fontFamily: "var(--font-mono)", marginBlockEnd: "0.25rem" }}>
+                  <div style={{ display: "flex", alignItems: "center", gap: "0.45rem", color: "#1677FF", fontSize: "0.8rem", fontFamily: "var(--font-mono)", marginBlockEnd: "0.25rem" }}>
                     <Globe size={14} aria-hidden="true" />
                     {off.region}
                   </div>
-                  <h3 style={{ fontFamily: "var(--font-display)", fontSize: "1.08rem", color: "#fff" }}>
+                  <h3 style={{ fontFamily: "var(--font-display)", fontSize: "1.08rem", color: "#1F2937" }}>
                     {off.entity}
                   </h3>
-                  <p style={{ fontSize: "0.86rem", color: "#F28C28", marginBlock: "0.2rem" }}>
+                  <p style={{ fontSize: "0.86rem", color: "#F28C28", fontWeight: 600, marginBlock: "0.2rem" }}>
                     {off.location}
                   </p>
-                  <p style={{ fontSize: "0.88rem", color: "#cbd5e1" }}>{off.role}</p>
+                  <p style={{ fontSize: "0.88rem", color: "#4B5563" }}>{off.role}</p>
                 </article>
               ))}
             </div>

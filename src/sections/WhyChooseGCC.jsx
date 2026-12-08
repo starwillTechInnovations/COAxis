@@ -30,13 +30,13 @@ export default function WhyChooseGCC({ onWatchVideo }) {
             </div>
 
             <div>
-              <span className="badge badge--orange" style={{ background: "rgba(242, 140, 40, 0.22)", color: "#fdba74", marginBlockEnd: "0.45rem" }}>
+              <span className="badge badge--orange" style={{ background: "rgba(242, 140, 40, 0.16)", color: "#b45309", marginBlockEnd: "0.45rem" }}>
                 Technology Preview
               </span>
-              <h3 style={{ fontFamily: "var(--font-display)", fontSize: "1.12rem", fontWeight: 700, color: "#ffffff", marginBlockEnd: "0.45rem" }}>
+              <h3 style={{ fontFamily: "var(--font-display)", fontSize: "1.12rem", fontWeight: 700, color: "var(--dark-text)", marginBlockEnd: "0.45rem" }}>
                 See Our Technology in Action
               </h3>
-              <p style={{ fontSize: "0.84rem", color: "#cbd5e1", marginBlockEnd: "0.95rem" }}>
+              <p style={{ fontSize: "0.84rem", color: "var(--muted-text)", marginBlockEnd: "0.95rem" }}>
                 Watch live LaserPro engraving, dual-source optics &amp; cutting workflows.
               </p>
               <Button
