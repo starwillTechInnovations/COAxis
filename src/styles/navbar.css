@@ -9,17 +9,8 @@
   background-color: #ffffff;
   color: var(--dark-text);
   border-block-end: 1px solid var(--border-light);
-  transition: background-color 0.28s ease, box-shadow 0.28s ease, border-color 0.28s ease, color 0.22s ease;
-}
-
-.site-header--home {
-  position: fixed;
-  inset-block-start: 0;
-  inset-inline: 0;
-  transform: translateY(-105%);
-  opacity: 0;
-  pointer-events: none;
   will-change: transform, opacity;
+  transition: background-color 0.28s ease, box-shadow 0.28s ease, border-color 0.28s ease, color 0.22s ease;
 }
 
 .site-header.is-scrolled {

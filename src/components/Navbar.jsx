@@ -17,8 +17,8 @@ export default function Navbar() {
   const { pathname } = useLocation();
   const isHome = pathname === "/";
   const headerRef = useRef(null);
-  const pastHeroRef = useRef(false);
   const inProductsRef = useRef(false);
+  const isFullscreenRef = useRef(false);
   const forceOpenRef = useRef(false);
   const [scrolled, setScrolled] = useState(false);
   const [activeMega, setActiveMega] = useState(null);
@@ -35,27 +35,40 @@ export default function Navbar() {
     const headerEl = headerRef.current;
     if (!headerEl) return;
 
-    if (!isHome) {
-      gsap.killTweensOf(headerEl);
-      gsap.set(headerEl, { clearProps: "transform,opacity,visibility,pointerEvents" });
+    const shouldHide =
+      !forceOpenRef.current &&
+      (isFullscreenRef.current || (isHome && inProductsRef.current));
+
+    if (!shouldHide) {
+      const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      gsap.to(headerEl, {
+        yPercent: 0,
+        autoAlpha: 1,
+        duration: reduced ? 0.01 : 0.34,
+        ease: "power3.out",
+        overwrite: "auto",
+        onStart: () => {
+          headerEl.style.pointerEvents = "auto";
+        },
+        onComplete: () => {
+          headerEl.style.pointerEvents = "auto";
+        },
+      });
       return;
     }
 
-    const shouldShow =
-      forceOpenRef.current || (pastHeroRef.current && !inProductsRef.current);
     const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-
     gsap.to(headerEl, {
-      yPercent: shouldShow ? 0 : -105,
-      autoAlpha: shouldShow ? 1 : 0,
-      duration: reduced ? 0.01 : shouldShow ? 0.36 : 0.3,
-      ease: shouldShow ? "power3.out" : "power2.in",
+      yPercent: -105,
+      autoAlpha: 0,
+      duration: reduced ? 0.01 : 0.28,
+      ease: "power2.in",
       overwrite: "auto",
       onStart: () => {
-        headerEl.style.pointerEvents = shouldShow ? "auto" : "none";
+        headerEl.style.pointerEvents = "none";
       },
       onComplete: () => {
-        headerEl.style.pointerEvents = shouldShow ? "auto" : "none";
+        headerEl.style.pointerEvents = "none";
       },
     });
   }, [isHome]);
@@ -77,27 +90,22 @@ export default function Navbar() {
     const headerEl = headerRef.current;
     if (!headerEl) return;
 
+    inProductsRef.current = false;
+    isFullscreenRef.current = Boolean(document.fullscreenElement);
+
     if (!isHome) {
-      pastHeroRef.current = true;
-      inProductsRef.current = false;
-      syncHeaderVisibility();
-      return;
+      gsap.killTweensOf(headerEl);
+      gsap.set(headerEl, { clearProps: "transform,opacity,visibility,pointerEvents" });
+      return undefined;
     }
 
-    pastHeroRef.current = false;
-    inProductsRef.current = false;
-    gsap.set(headerEl, { yPercent: -105, autoAlpha: 0, pointerEvents: "none" });
+    // Ensure navbar starts visible cleanly on Home
+    gsap.set(headerEl, { yPercent: 0, autoAlpha: 1, pointerEvents: "auto" });
 
     let ctx = null;
     const rafId = requestAnimationFrame(() => {
-      const introEl = document.getElementById("company-intro");
       const productsEl = document.getElementById("product-divisions");
 
-      // Sync initial position in case page loads or navigates via hash link
-      if (introEl) {
-        const introRect = introEl.getBoundingClientRect();
-        pastHeroRef.current = introRect.top <= window.innerHeight * 0.75;
-      }
       if (productsEl) {
         const prodRect = productsEl.getBoundingClientRect();
         inProductsRef.current =
@@ -107,25 +115,6 @@ export default function Navbar() {
       syncHeaderVisibility();
 
       ctx = gsap.context(() => {
-        if (introEl) {
-          ScrollTrigger.create({
-            trigger: introEl,
-            start: "top 75%",
-            onEnter: () => {
-              pastHeroRef.current = true;
-              syncHeaderVisibility();
-            },
-            onEnterBack: () => {
-              pastHeroRef.current = true;
-              syncHeaderVisibility();
-            },
-            onLeaveBack: () => {
-              pastHeroRef.current = false;
-              syncHeaderVisibility();
-            },
-          });
-        }
-
         if (productsEl) {
           ScrollTrigger.create({
             trigger: productsEl,
@@ -154,12 +143,16 @@ export default function Navbar() {
       }, headerRef);
     });
 
-    const onFullscreenOrResize = () => ScrollTrigger.refresh();
-    document.addEventListener("fullscreenchange", onFullscreenOrResize);
+    const onFullscreenChange = () => {
+      isFullscreenRef.current = Boolean(document.fullscreenElement);
+      syncHeaderVisibility();
+      ScrollTrigger.refresh();
+    };
+    document.addEventListener("fullscreenchange", onFullscreenChange);
 
     return () => {
       cancelAnimationFrame(rafId);
-      document.removeEventListener("fullscreenchange", onFullscreenOrResize);
+      document.removeEventListener("fullscreenchange", onFullscreenChange);
       if (ctx) ctx.revert();
     };
   }, [isHome, pathname, syncHeaderVisibility]);
@@ -215,7 +208,7 @@ export default function Navbar() {
   return (
     <header
       ref={headerRef}
-      className={`site-header ${scrolled ? "is-scrolled" : ""} ${isHome ? "site-header--home" : ""}`}
+      className={`site-header ${scrolled ? "is-scrolled" : ""}`}
       onMouseLeave={() => setActiveMega(null)}
     >
       <a href="#main-content" className="skip-link">

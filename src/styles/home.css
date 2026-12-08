@@ -2,17 +2,20 @@
    Homepage Sections — Balanced Neutral + Industrial Navy/White/Grey Rhythm
    ========================================================================== */
 
-/* 1. Full-Width Video Industrial Hero (100vh unobstructed) */
+/* 1. Full-Width Video Industrial Hero */
 .hero {
   position: relative;
-  min-block-size: 100vh;
-  min-block-size: 100dvh;
+  min-block-size: clamp(560px, calc(100dvh - 102px), 840px);
   display: flex;
   align-items: center;
   background-color: #07142d;
   color: var(--white);
   overflow: clip;
-  padding-block: clamp(4rem, 7vw, 6.5rem);
+  padding-block: clamp(3.5rem, 6vw, 5.5rem);
+}
+
+:fullscreen .hero {
+  min-block-size: 100dvh;
 }
 
 .hero__bg {
@@ -136,7 +139,7 @@
 
 /* 2. Company Intro Editorial Split & Tight Top Heading Spacing */
 #company-intro {
-  padding-block: clamp(5.75rem, 8vw, 7rem) 1.5rem;
+  padding-block: clamp(1.85rem, 3vw, 2.65rem) 1.35rem;
 }
 
 #product-divisions,
