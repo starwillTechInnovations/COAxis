@@ -8,6 +8,7 @@ import { products } from "../data/products";
 import { applications } from "../data/applications";
 import { knowledgeArticles } from "../data/services";
 import Button from "./Button";
+import GccLogo from "./GccLogo";
 import MegaMenu from "./MegaMenu";
 import SearchBar from "./SearchBar";
 
@@ -249,17 +250,7 @@ export default function Navbar() {
       {/* Primary Header */}
       <div className="container header-inner">
         <Link to="/" className="site-logo" aria-label="GCC World Home">
-          <img
-            src="/logo/gcc-mark.svg"
-            alt=""
-            className="site-logo__mark"
-            width={38}
-            height={38}
-          />
-          <span>
-            <span className="site-logo__name">GCC</span>
-            <span className="site-logo__sub">World · Visual Tech</span>
-          </span>
+          <GccLogo color="#00479E" width={120} height={35} />
         </Link>
 
         <nav className="site-nav" aria-label="Primary">

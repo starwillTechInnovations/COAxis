@@ -30,8 +30,8 @@ export default function Products() {
   return (
     <>
       <SeoMeta
-        title="Industrial Machinery Catalog — Laser, Plotter, UV & Digital Finishing"
-        description="Browse GCC World's six machinery divisions: Cutting Plotter, Laser Engraver, Laser Cutter, Laser Marker, UV-Curable Inkjet Printers, and Digital Finishing Equipment."
+        title="Industrial Machinery Catalog — Laser & Cutting Plotter Systems"
+        description="Browse GCC World's four machinery divisions: Cutting Plotter, Laser Engraver, Laser Cutter, and Laser Marker."
       />
 
       <ProductDivisionTabs
@@ -43,7 +43,7 @@ export default function Products() {
         }
         description={
           selectedCategory === "all"
-            ? "Six core divisions spanning vinyl cutting plotters, CO2 & fiber laser engravers/cutters, industrial laser markers, UV-LED printers, and digital finishing systems."
+            ? "Four core divisions spanning vinyl cutting plotters, CO2 & fiber laser engravers, laser cutters, and industrial laser markers."
             : productCategories.find((c) => c.slug === selectedCategory)?.shortDescription
         }
       />

@@ -102,8 +102,11 @@
 }
 
 .products-bento-card--small {
-  grid-column: span 4;
+  grid-column: 1 / -1;
   grid-row: span 1;
+  display: grid;
+  grid-template-columns: minmax(240px, 0.38fr) minmax(0, 0.62fr);
+  align-items: stretch;
 }
 
 .products-bento-card__media {
@@ -951,7 +954,7 @@
 
 .gcc-division-tabs-list {
   display: grid;
-  grid-template-columns: repeat(7, minmax(128px, 1fr));
+  grid-template-columns: repeat(5, minmax(130px, 1fr));
   overflow-x: auto;
   scrollbar-width: none;
   border-radius: 2px 2px 0 0;

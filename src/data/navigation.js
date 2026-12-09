@@ -29,7 +29,6 @@ export const languages = [
 ];
 
 export const mainNavItems = [
-  { label: "Home", path: "/" },
   { label: "Products", path: "/products", megaMenuKey: "products" },
   { label: "Applications", path: "/applications", megaMenuKey: "applications" },
   { label: "Showcase", path: "/showcase", megaMenuKey: "showcase" },
@@ -43,7 +42,7 @@ export const megaMenuConfigs = {
   products: {
     title: "GCC Equipment Portfolio",
     description:
-      "Six specialized machinery divisions engineered for laser engraving, cutting, marking, vinyl plotting, UV printing, and digital finishing.",
+      "Four specialized machinery divisions engineered for laser engraving, cutting, marking, and vinyl plotting.",
     ctaLabel: "Browse All Products",
     ctaPath: "/products",
     items: [
@@ -70,18 +69,6 @@ export const megaMenuConfigs = {
         description: "Permanent component identification, coding & traceability.",
         path: "/products/laser-marker",
         image: "/images/products/laser-marker-galvo.jpg",
-      },
-      {
-        title: "UV-Curable Inkjet Printers",
-        description: "Direct-to-substrate UV-LED curing on rigid & custom items.",
-        path: "/products/uv-curable-inkjet-printers",
-        image: "/images/products/uv-curable-inkjet-printer.jpg",
-      },
-      {
-        title: "Digital Finishing Equipment",
-        description: "Automated digital cutting, creasing & finishing lines.",
-        path: "/products/digital-finishing-equipment",
-        image: "/images/products/digital-finishing-equipment.jpg",
       },
     ],
   },
@@ -296,8 +283,6 @@ export const footerGroups = [
       { label: "Laser Engraver", path: "/products/laser-engraver" },
       { label: "Laser Cutter", path: "/products/laser-cutter" },
       { label: "Laser Marker", path: "/products/laser-marker" },
-      { label: "UV-Curable Inkjet Printers", path: "/products/uv-curable-inkjet-printers" },
-      { label: "Digital Finishing Equipment", path: "/products/digital-finishing-equipment" },
     ],
   },
   {

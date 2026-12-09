@@ -11,8 +11,6 @@ const BENTO_TIERS = {
   "laser-cutter": { tier: "medium", badge: "Sheet & Metal", cta: "View Details" },
   "cutting-plotter": { tier: "medium", badge: "AAS II Contour", cta: "View Details" },
   "laser-marker": { tier: "small", badge: "Galvo Marking", cta: "View Details" },
-  "uv-curable-inkjet-printers": { tier: "small", badge: "UV-LED Direct", cta: "View Details" },
-  "digital-finishing-equipment": { tier: "small", badge: "Auto Sheet", cta: "View Details" },
 };
 
 const BENTO_ORDER = [
@@ -20,8 +18,6 @@ const BENTO_ORDER = [
   "laser-cutter",
   "cutting-plotter",
   "laser-marker",
-  "uv-curable-inkjet-printers",
-  "digital-finishing-equipment",
 ];
 
 export default function ProductSection() {

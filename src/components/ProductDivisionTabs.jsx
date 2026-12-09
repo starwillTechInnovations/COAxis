@@ -19,7 +19,7 @@ export default function ProductDivisionTabs({
     description ||
     (activeCategory
       ? activeCategory.shortDescription
-      : "Explore the complete GCC portfolio across cutting plotters, CO2 & fiber laser engravers, laser cutters, industrial galvo markers, UV-LED inkjet printers, and digital finishing systems.");
+      : "Explore the GCC portfolio across cutting plotters, CO2 & fiber laser engravers, laser cutters, and industrial galvo markers.");
 
   const backdropSrc =
     bannerImage || "/images/banners/products-banner-bg.jpg";
