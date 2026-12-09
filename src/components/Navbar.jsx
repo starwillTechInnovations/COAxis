@@ -249,8 +249,8 @@ export default function Navbar() {
 
       {/* Primary Header */}
       <div className="container header-inner">
-        <Link to="/" className="site-logo" aria-label="GCC World Home">
-          <GccLogo color="#00479E" width={120} height={35} />
+        <Link to="/" className="site-logo" aria-label="COAxis Home">
+          <GccLogo variant="header" />
         </Link>
 
         <nav className="site-nav" aria-label="Primary">

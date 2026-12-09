@@ -98,8 +98,8 @@ export default function Footer() {
 
       <div className="container footer-main">
         <div className="footer-brand">
-          <Link to="/" className="footer-brand__logo" aria-label="GCC World Home">
-            <GccLogo color="#FFFFFF" width={116} height={34} />
+          <Link to="/" className="footer-brand__logo" aria-label="COAxis Home">
+            <GccLogo variant="footer" />
           </Link>
 
           <p className="footer-brand__tagline">
