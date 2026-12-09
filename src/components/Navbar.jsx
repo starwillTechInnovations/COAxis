@@ -216,37 +216,6 @@ export default function Navbar() {
         Skip to main content
       </a>
 
-      {/* Corporate Utility Bar */}
-      <div className="header-utility">
-        <div className="container header-utility__inner">
-          <div className="header-utility__group">
-            <span>
-              <Globe size={13} style={{ display: "inline", verticalAlign: "-2px", marginInlineEnd: "0.35rem" }} aria-hidden="true" />
-              {siteMetadata.companyName} · Est. {siteMetadata.founded}
-            </span>
-          </div>
-          <div className="header-utility__group">
-            <Link to="/downloads">Downloads</Link>
-            <Link to="/distributor-registration">Become a Distributor</Link>
-            <label htmlFor="header-lang-select" className="visually-hidden">
-              Select Language
-            </label>
-            <select
-              id="header-lang-select"
-              className="lang-select"
-              value={lang}
-              onChange={(e) => setLang(e.target.value)}
-            >
-              {languages.map((l) => (
-                <option key={l.code} value={l.code}>
-                  {l.code} — {l.label}
-                </option>
-              ))}
-            </select>
-          </div>
-        </div>
-      </div>
-
       {/* Primary Header */}
       <div className="container header-inner">
         <Link to="/" className="site-logo" aria-label="COAxis Home">
@@ -271,7 +240,6 @@ export default function Navbar() {
                     onFocus={() => setActiveMega(hasMega ? item.megaMenuKey : null)}
                   >
                     {item.label}
-                    {hasMega && <ChevronDown size={14} aria-hidden="true" />}
                   </Link>
                 </li>
               );

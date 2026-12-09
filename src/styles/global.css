@@ -36,7 +36,7 @@
   --container-max: 1340px;
   --container-pad: clamp(1rem, 2.8vw, 2.25rem);
   --section-py: clamp(2rem, 3.2vw, 3rem);
-  --header-h: 68px;
+  --header-h: 82px;
 
   --radius-sm: 6px;
   --radius-md: 10px;
